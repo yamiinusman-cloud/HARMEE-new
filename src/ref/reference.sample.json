@@ -1,0 +1,67 @@
+{
+  "_note": "SAMPLE reference data for development and tests only. Pilot city is TBD (A1). Replace with the approved reference source before pilot. Staleness windows are the provisional placeholders from the source baseline (FR-M2-026).",
+  "regions": [
+    {
+      "code": "REGION_A",
+      "name": "Sample Region A"
+    }
+  ],
+  "cities": [
+    {
+      "code": "CITY_A",
+      "regionCode": "REGION_A",
+      "name": "Sample City A"
+    },
+    {
+      "code": "CITY_B",
+      "regionCode": "REGION_A",
+      "name": "Sample City B"
+    }
+  ],
+  "subcities": [
+    {
+      "code": "SUB_A1",
+      "cityCode": "CITY_A",
+      "name": "Sample Subcity A1"
+    }
+  ],
+  "kebeles": [
+    {
+      "code": "KEB_A1_01",
+      "subcityCode": "SUB_A1",
+      "name": "Sample Kebele A1-01"
+    }
+  ],
+  "categories": [
+    {
+      "code": "GOVERNMENT_OFFICE",
+      "name": "Government office",
+      "stalenessDays": 90
+    },
+    {
+      "code": "HEALTH_FACILITY",
+      "name": "Health facility",
+      "stalenessDays": 90
+    },
+    {
+      "code": "PHARMACY",
+      "name": "Pharmacy",
+      "stalenessDays": 90
+    },
+    {
+      "code": "HOTEL",
+      "name": "Hotel",
+      "stalenessDays": 180
+    },
+    {
+      "code": "SHOP_SERVICE",
+      "name": "Shop or service",
+      "stalenessDays": 180
+    },
+    {
+      "code": "ATTRACTION",
+      "name": "Attraction",
+      "stalenessDays": 365
+    }
+  ]
+}

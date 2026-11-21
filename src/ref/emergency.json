@@ -1,0 +1,7 @@
+{
+  "_note": "PLACEHOLDER. Emergency contacts must be supplied and verified by the pilot authority before any package includes them. No numbers are asserted here.",
+  "contacts": [
+    { "code": "EMERGENCY_POLICE", "label": "Police", "number": null, "verified": false },
+    { "code": "EMERGENCY_AMBULANCE", "label": "Ambulance", "number": null, "verified": false }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "super-app-core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Super App Phase 1 core: platform foundation and M1 Identity and Location Defaults",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node scripts/demo-seed.mjs",
+    "test": "node --test"
+  }
+}

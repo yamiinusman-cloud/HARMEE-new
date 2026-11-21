@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0ea5e9">
+  <title>HARMEE · Your city in one app</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="splash" aria-hidden="true">
+    <div class="splash-inner">
+      <svg class="logo" viewBox="0 0 64 64"><path class="chev" d="M12 36v9l20 17 20-17v-9L32 53z"/><path class="pin" d="M32 2a19 19 0 0 0-19 19c0 11 13 21 19 27 6-6 19-16 19-27A19 19 0 0 0 32 2z" stroke="#fff" stroke-width="3"/><circle class="hole" cx="32" cy="21" r="11"/><path class="arrow" d="M29 13h6v7h5l-8 9-8-9h5z"/></svg>
+      <span class="wordmark">HARMEE</span>
+      <p>Your city in one app</p>
+    </div>
+  </div>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#/home"><svg class="logo" width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><path class="chev" d="M12 36v9l20 17 20-17v-9L32 53z"/><path class="pin" d="M32 2a19 19 0 0 0-19 19c0 11 13 21 19 27 6-6 19-16 19-27A19 19 0 0 0 32 2z" stroke="#fff" stroke-width="3"/><circle class="hole" cx="32" cy="21" r="11"/><path class="arrow" d="M29 13h6v7h5l-8 9-8-9h5z"/></svg><span class="wordmark">HARMEE</span></a>
+      <nav id="nav" aria-label="Main"></nav>
+      <div id="tools" class="tools"></div>
+    </div>
+  </header>
+  <main id="view" tabindex="-1"><p class="muted">Loading…</p></main>
+  <footer class="foot">
+    <span>HARMEE · Demo data. Places and organizations are samples; regions and cities are Ethiopian.</span>
+    <nav aria-label="More">
+      <a href="#/org/signin">For organizations</a>
+      <a href="#/admin/signin">Staff sign in</a>
+    </nav>
+  </footer>
+  <nav id="tabbar" class="tabbar" aria-label="Quick"></nav>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>
