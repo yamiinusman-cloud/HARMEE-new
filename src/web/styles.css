@@ -33,7 +33,7 @@ code { background:#eef2f7; padding:.1rem .35rem; border-radius:6px; font-size:.9
 #nav a { color:var(--ink-2); padding:.45rem .75rem; border-radius:999px; font-weight:500; font-size:.95rem; white-space:nowrap; display:inline-flex; gap:.4rem; align-items:center; }
 #nav a:hover { background:#f1f5f9; text-decoration:none; }
 #nav a.active { background:var(--brand-soft); color:var(--brand-dark); }
-.tools { display:flex; align-items:center; gap:.5rem; }
+.tools { display:flex; align-items:center; gap:.5rem; margin-left:auto; flex-shrink:0; }
 .tools select { width:auto; padding:.4rem 1.9rem .4rem .7rem; border-radius:999px; font-size:.9rem; background-color:#f8fafc; }
 .avatar { width:36px; height:36px; border-radius:50%; display:inline-grid; place-items:center; font-weight:700; color:#fff;
   background:linear-gradient(135deg, var(--brand), var(--brand-2)); font-size:.95rem; }
